@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi there, I'm Anjani! 👋
 
-<!--
-**anjani6283dev/anjani6283dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### BCA Student | Aspiring Software Developer
 
-Here are some ideas to get you started:
+I'm a Computer Applications student passionate about programming and problem-solving.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 Currently pursuing BCA
+- 🌱 Learning Data Structures & Algorithms
+- 💻 Exploring C, JavaScript and Python
+- 🎯 Working towards becoming a skilled Software Developer
+- 📚 Interested in technology, coding and continuous learning
+
+### 🛠️ Languages & Technologies
+
+- C
+- JavaScript (Learning)
+- Python (Learning)
+
+### 📌 My Goals
+
+- Strengthen my programming fundamentals
+- Practice DSA consistently
+- Build real-world projects
+- Prepare for MCA entrance examinations
+
+### 🤝 Let's Connect
+
+Thanks for visiting my profile! 😊
